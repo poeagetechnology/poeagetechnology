@@ -1,0 +1,176 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/aboutus",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/our-company",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/groups",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai",
+      "destination": "/artificial-intelligence/",
+      "permanent": true
+    },
+    {
+      "source": "/tiger-chatbot",
+      "destination": "/artificial-intelligence/business-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/app",
+      "destination": "/mobile-app-development/",
+      "permanent": true
+    },
+    {
+      "source": "/web",
+      "destination": "/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/ux",
+      "destination": "/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/cloud",
+      "destination": "/web-application-development/",
+      "permanent": true
+    },
+    {
+      "source": "/soft",
+      "destination": "/enterprise-software/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/enterprise-software/",
+      "permanent": true
+    },
+    {
+      "source": "/crm",
+      "destination": "/enterprise-software/crm-development/",
+      "permanent": true
+    },
+    {
+      "source": "/digi",
+      "destination": "/digital-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/serve",
+      "destination": "/industries/",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/hire",
+      "destination": "/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/quotes",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/help-center",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms-and-conditions/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

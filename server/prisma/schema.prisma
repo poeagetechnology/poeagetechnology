@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+  // The extra target lets the same build run on Vercel and most Linux hosts.
+  binaryTargets = ["native", "rhel-openssl-3.0.x", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum EnquiryStatus {
+  NEW
+  CONTACTED
+  QUALIFIED
+  CLOSED
+  SPAM
+}
+
+model Enquiry {
+  id        String        @id @default(uuid()) @db.Uuid
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  status    EnquiryStatus @default(NEW)
+  name      String        @db.VarChar(100)
+  company   String?       @db.VarChar(150)
+  email     String        @db.VarChar(200)
+  phone     String        @db.VarChar(20)
+  industry  String?       @db.VarChar(60)
+  service   String        @db.VarChar(60)
+  product   String?       @db.VarChar(80)
+  message   String        @db.Text
+  page      String?       @db.VarChar(200)
+
+  @@index([status, createdAt])
+  @@map("enquiries")
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "poeage-crm",
+    "name": "Poeage CRM",
+    "category": "CRM",
+    "collections": ["crm-erp"],
+    "industry": "Sales and service teams",
+    "availability": "Demo on request",
+    "summary": "Organise leads, manage follow-ups and run the sales pipeline from one system.",
+    "description": "Poeage CRM gives a sales team one place to record every enquiry, see who owns it and know what should happen next. It suits businesses that currently track leads across spreadsheets, phone contacts and WhatsApp chats and lose some of them on the way.",
+    "features": ["Lead capture and assignment", "Follow-up tracking and reminders", "Sales pipeline by stage", "Customer history on one screen", "Sales and activity reports"],
+    "related": "/enterprise-software/crm-development/"
+  },
+  {
+    "slug": "poeage-erp",
+    "name": "Poeage ERP",
+    "category": "ERP",
+    "collections": ["crm-erp"],
+    "industry": "Trading, manufacturing and services",
+    "availability": "Demo on request",
+    "summary": "Purchase, stock, sales, finance and administration working from the same records.",
+    "description": "Poeage ERP connects the departments that usually keep separate books. A purchase updates stock, a sale updates receivables, and the owner sees one set of figures. Modules are configured to match how the business already runs.",
+    "features": ["Purchase and supplier records", "Inventory across locations", "Sales and receivables", "Finance and administration", "Management reports"],
+    "related": "/enterprise-software/erp-development/"
+  },
+  {
+    "slug": "poeage-medical-crm",
+    "name": "Poeage Medical CRM",
+    "category": "Healthcare",
+    "collections": ["healthcare", "crm-erp"],
+    "industry": "Clinics and hospitals",
+    "availability": "Demo on request",
+    "summary": "Patient enquiries, appointments and follow-up communication for clinics and hospitals.",
+    "description": "Poeage Medical CRM manages the relationship side of care: the first enquiry, the booking, the reminder and the follow-up after a visit. It supports multiple branches and limits what each member of staff can see by role.",
+    "features": ["Patient enquiry tracking", "Appointment coordination", "Follow-up and recall lists", "Multi-branch workflows", "Role-based access"],
+    "related": "/healthcare-technology/medical-crm/"
+  },
+  {
+    "slug": "poeage-medical-erp",
+    "name": "Poeage Medical ERP",
+    "category": "Healthcare",
+    "collections": ["healthcare", "crm-erp"],
+    "industry": "Hospitals and multi-department clinics",
+    "availability": "Demo on request",
+    "summary": "Departments, billing, pharmacy, laboratory and stores connected for hospital administration.",
+    "description": "Poeage Medical ERP covers the operational side of a hospital. Consultation, laboratory, pharmacy and billing share one patient record, so charges are captured where care happens and administrators can see each department's position.",
+    "features": ["Department-wise workflows", "Medical billing", "Pharmacy and medical inventory", "Laboratory management", "Staff and administration", "Healthcare reporting"],
+    "related": "/healthcare-technology/medical-erp/"
+  },
+  {
+    "slug": "billing-software",
+    "name": "Poeage Billing",
+    "category": "Billing",
+    "collections": ["crm-erp"],
+    "industry": "Retail, wholesale and services",
+    "availability": "Demo on request",
+    "summary": "Invoicing, inventory and transaction records for businesses in different industries.",
+    "description": "Poeage Billing handles invoices, payments and stock for retail counters, wholesalers and service businesses.",
+    "features": ["GST invoice formats", "Stock updates on every bill", "Payments and outstanding dues", "Item, tax and customer masters", "Daily sales reports"],
+    "related": "/products/billing-software/",
+    "ownPage": true
+  },
+  {
+    "slug": "poeage-lms",
+    "name": "Poeage LMS",
+    "category": "Education",
+    "collections": ["education"],
+    "industry": "Colleges, schools and training institutes",
+    "availability": "Demo on request",
+    "summary": "Courses, assessments, attendance and certificates for institutions with many departments.",
+    "description": "Poeage LMS gives students, instructors and administrators their own dashboards over a shared course catalogue. Each department manages its own programmes while the institution keeps one view of progress and results.",
+    "features": ["Student, instructor and admin dashboards", "Video lessons and live classes", "Assignments, quizzes and online exams", "Attendance and progress tracking", "Certificates", "Multi-department administration"],
+    "related": "/e-learning/"
+  },
+  {
+    "slug": "poeage-hub",
+    "name": "Poeage Hub",
+    "category": "E-commerce",
+    "collections": [],
+    "industry": "Multi-vendor commerce",
+    "availability": "In development",
+    "summary": "A multi-vendor marketplace platform for managing products, vendors and customer orders.",
+    "description": "Poeage Hub is the company's own marketplace initiative. Vendors list and manage their products, customers order across vendors, and the platform operator manages the catalogue and order flow.",
+    "features": ["Vendor management", "Product catalogue", "Order workflows"],
+    "related": "/saas-development/"
+  }
+]

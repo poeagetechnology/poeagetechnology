@@ -1,0 +1,323 @@
+export const aiPages = [
+  {
+    path: '/artificial-intelligence/', service: 'AI & Machine Learning',
+    visual: { type: 'flow', label: 'How an AI feature reaches daily use', nodes: ['Business question', 'Data you already hold', 'Small working model', 'Checked by your team', 'Built into your software'] },
+    lead: 'AI features that answer a business question: which leads to call first, what stock will run out, which documents need attention.',
+    answer: ['Which company provides AI development in Tamil Nadu?', 'Poeage Technology Private Limited develops AI and machine learning software from Erode, Tamil Nadu. Its work covers chatbots and voice agents, document reading, prediction, recommendation and computer vision, usually added to an existing website, CRM or ERP rather than delivered as a separate tool.'],
+    blocks: [
+      { t: 'cards', h: 'What we develop', items: [
+        ['Generative AI assistants', 'Assistants that answer from your own documents and show where each answer came from.'],
+        ['Chatbots and voice agents', 'Enquiry handling on your website, WhatsApp or phone line, with handover to a person.'],
+        ['Predictive analytics', 'Demand, payment delay or customer churn estimates based on your past records.'],
+        ['Computer vision', 'Inspection, counting and recognition from camera images.'],
+        ['Language processing', 'Sorting emails, extracting fields from documents and searching across Tamil and English text.'],
+        ['Recommendation systems', 'Product, course or content suggestions based on behaviour and similarity.'],
+      ] },
+      { t: 'table', h: 'Match the method to the problem', intro: 'Not every problem needs a language model. This is how we usually decide.', head: ['Your problem', 'Likely approach', 'What it needs'], rows: [
+        ['“People ask the same questions all day.”', 'Assistant over your documents', 'Current, accurate source documents'],
+        ['“We never know what to reorder.”', 'Demand forecasting', 'A year or more of clean sales data'],
+        ['“Staff type in bills by hand.”', 'Document reading with review', 'Sample documents of every format'],
+        ['“Defects reach the customer.”', 'Computer vision', 'Images of good and bad parts'],
+        ['“Reports take two days.”', 'Data pipeline and dashboard', 'Access to the source systems'],
+      ] },
+      { t: 'list', h: 'How we keep AI dependable', items: ['Results are tested on your own examples before launch, and the error rate is written down.', 'Answers that affect money, health or legal matters go to a person for approval.', 'Personal data is limited to what the feature needs, with the Digital Personal Data Protection Act in mind.', 'Usage and running cost are visible, so there is no surprise in the monthly bill.', 'You can switch model providers without rebuilding the product.'] },
+      { t: 'chips', h: 'Technology', items: ['Python', 'PyTorch', 'scikit-learn', 'OpenCV', 'Large language model APIs', 'Retrieval over private documents', 'PostgreSQL and vector search', 'FastAPI', 'Node.js', 'Cloud and on-premises hosting'] },
+    ],
+    faqs: [
+      ['Do we need a lot of data to start with AI?', 'It depends on the task. Document assistants work with the files you already have. Forecasting needs a reasonable history. We check your data first and tell you if it is not ready.'],
+      ['Can AI be added to our existing CRM or ERP?', 'Yes, in most cases. If the system has an API or an accessible database, AI features can read from it and write results back.'],
+      ['Will our business data be used to train public models?', 'We choose services and settings that do not train on customer data, and we can deploy open models on your own infrastructure when a policy requires it.'],
+    ],
+    related: ['/artificial-intelligence/business-automation/', '/robotics-automation/ai-robotics/', '/products/ai-automation/'],
+  },
+  {
+    path: '/artificial-intelligence/business-automation/', service: 'AI & Machine Learning',
+    visual: { type: 'flow', label: 'A WhatsApp enquiry, handled', nodes: ['Customer sends a message', 'Assistant answers and asks for details', 'Lead created in the CRM', 'Salesperson notified', 'Follow-up scheduled'] },
+    lead: 'Chatbots, voice agents and automated workflows that pick up routine work and hand the rest to the right person.',
+    answer: ['What is AI business automation?', 'AI business automation combines fixed workflow rules with AI that can read, listen and write. The AI understands an email, call or document. The workflow then creates the record, assigns the task or sends the reply. A person handles anything unclear or sensitive.'],
+    blocks: [
+      { t: 'cards', h: 'What can be automated', items: [
+        ['Customer enquiries', 'Common questions answered at any hour on your website and WhatsApp, with the conversation saved.'],
+        ['Phone calls', 'Voice agents for booking, reminders and simple status calls, in the languages your customers use.'],
+        ['Documents', 'Bills, orders and forms read, checked and entered, with doubtful fields highlighted.'],
+        ['Follow-ups', 'Quotations, payments and renewals chased on schedule until someone replies.'],
+        ['Internal requests', 'Leave, purchase and expense approvals sent to the right manager.'],
+        ['Reporting', 'Daily figures collected from several systems and sent before the morning meeting.'],
+      ] },
+      { t: 'steps', h: 'Start with one workflow', items: [
+        ['Pick the most annoying task', 'Ask the team which job they would happily give away. It is usually the right place to begin.'],
+        ['Measure it', 'We count how often it happens, how long it takes and how often it goes wrong.'],
+        ['Automate with a person watching', 'Each output is approved by staff for the first few weeks.'],
+        ['Let it run, then expand', 'Approval stays for exceptions. The next workflow starts once the figures improve.'],
+      ] },
+      { t: 'list', h: 'Rules we follow for chatbots and voice agents', items: ['The assistant says that it is automated.', 'A person can always be reached.', 'It answers only from approved information and says so when it does not know.', 'Prices, medical advice and legal commitments are never improvised.', 'Conversations are stored securely and only as long as needed.'] },
+    ],
+    faqs: [
+      ['Can the chatbot reply in Tamil?', 'Yes. Current language models handle Tamil and English, including messages that mix both. We test with real customer messages before launch.'],
+      ['Does it work with WhatsApp?', 'Yes, through the official WhatsApp Business Platform. It requires a verified business account and approved message templates for messages you send first.'],
+      ['How is this different from RPA?', 'RPA repeats fixed steps on a screen. AI automation can also understand free text, speech and scanned documents. They are often used together.'],
+    ],
+    related: ['/artificial-intelligence/', '/robotics-automation/robotic-process-automation/', '/enterprise-software/crm-development/'],
+  },
+]
+
+export const enterprisePages = [
+  {
+    path: '/enterprise-software/', service: 'ERP Software',
+    visual: { type: 'hub', label: 'One set of records', center: 'Shared business data', nodes: ['CRM', 'ERP', 'Billing', 'HRMS', 'Inventory', 'Reports'] },
+    lead: 'CRM, ERP, billing, HR and industry software that share one set of records, so departments stop reconciling with each other.',
+    answer: ['What is enterprise software?', 'Enterprise software runs the core operations of an organisation: customers, orders, stock, accounts, people and reporting. Unlike separate office tools, its modules share the same data. An order entered by sales is immediately visible to stores, dispatch and accounts.'],
+    blocks: [
+      { t: 'table', h: 'What we build', head: ['System', 'What it manages', 'Who uses it'], rows: [
+        ['CRM', 'Leads, follow-ups, quotations and customer history', 'Sales and service teams'],
+        ['ERP', 'Purchase, stock, production, sales and finance', 'The whole business'],
+        ['Billing', 'Invoices, payments and dues', 'Counters and accounts'],
+        ['HRMS and payroll', 'Attendance, leave, salary and documents', 'HR and employees'],
+        ['Inventory', 'Stock by item, batch and location', 'Stores and purchase'],
+        ['School and college management', 'Admissions, fees, timetable and results', 'Institutions'],
+        ['Retail and restaurant management', 'Counter sales, tables, kitchen orders and stock', 'Outlets and chains'],
+        ['Business intelligence', 'Dashboards across all of the above', 'Owners and managers'],
+      ] },
+      { t: 'cards', h: 'Signs that you have outgrown spreadsheets', items: [
+        ['Two people give two answers', 'Stock or dues differ depending on whose file you open.'],
+        ['One person holds the process together', 'When they are on leave, reports stop.'],
+        ['Month-end takes a week', 'Most of that time goes into collecting data, not checking it.'],
+        ['Enquiries go missing', 'Nobody can say how many came in last month or what happened to them.'],
+      ] },
+      { t: 'steps', h: 'How we deliver', items: [
+        ['Understand the work', 'We sit with each department and follow a real order from start to finish.'],
+        ['Agree the first release', 'Only the modules that remove the biggest problem. Everything else goes on a list.'],
+        ['Build in short cycles', 'You see working screens every couple of weeks and correct us early.'],
+        ['Move the data', 'Masters and balances are cleaned, imported and signed off.'],
+        ['Train and support', 'Role-wise training, a period of close support, then planned improvements.'],
+      ] },
+      { t: 'chips', h: 'Technology', items: ['React', 'Node.js', 'PostgreSQL', 'Prisma', 'REST APIs', 'Role-based access', 'Audit logs', 'Cloud or on-premises'] },
+    ],
+    faqs: [
+      ['Should we buy ready-made software or build custom?', 'Buy when your process is standard. Build when the process is what makes you competitive, or when you would pay for many features you never use. Configuring a ready product with a few custom modules is often the best middle path.'],
+      ['Can you integrate with Tally or our existing software?', 'Usually, yes. We check what the existing software can export or expose through an interface, then agree on which system owns each piece of data.'],
+      ['Who owns the software and the data?', 'You always own your data. Ownership of custom source code is stated in the contract before work starts.'],
+    ],
+    related: ['/enterprise-software/crm-development/', '/enterprise-software/erp-development/', '/healthcare-technology/'],
+  },
+  {
+    path: '/enterprise-software/crm-development/', service: 'CRM Software',
+    visual: { type: 'flow', label: 'One enquiry, start to finish', nodes: ['Enquiry captured', 'Assigned to a salesperson', 'Quotation sent', 'Follow-up until decision', 'Customer record kept'] },
+    lead: 'A CRM built around how your team actually sells, so every enquiry has an owner, a next step and a history.',
+    answer: ['Which company provides CRM software in Erode?', 'Poeage Technology Private Limited, located in Kavandhapadi, Erode, provides CRM software for businesses in Erode and across Tamil Nadu. It offers its own product, Poeage CRM, which can be configured for a business, and develops custom CRM systems where the sales process needs something different.'],
+    blocks: [
+      { t: 'cards', h: 'What the CRM handles', items: [
+        ['Lead capture', 'Enquiries from your website, phone, WhatsApp, campaigns and walk-ins land in one list.'],
+        ['Assignment', 'Leads go to the right person by area, product or turn, with no gaps.'],
+        ['Follow-ups', 'Each lead carries a next action and a date. Missed ones are visible to the manager.'],
+        ['Quotations', 'Prepared from your price list, versioned and linked to the customer.'],
+        ['Customer history', 'Calls, visits, orders and complaints on a single screen.'],
+        ['Reports', 'Source of enquiries, conversion by stage and activity by salesperson.'],
+      ] },
+      { t: 'table', h: 'CRM and ERP: what is the difference?', head: ['', 'CRM', 'ERP'], rows: [
+        ['Purpose', 'Win and keep customers', 'Run operations'],
+        ['Main users', 'Sales, marketing, service', 'Purchase, stores, production, accounts'],
+        ['Key records', 'Leads, contacts, quotations', 'Orders, stock, invoices, ledgers'],
+        ['Start here if', 'Enquiries are being lost', 'Stock and accounts do not agree'],
+      ] },
+      { t: 'list', h: 'Why CRM projects fail, and how we avoid it', items: ['Too many mandatory fields. We ask for the minimum at each stage.', 'It works only at a desk. Ours is usable on a phone, between visits.', 'Salespeople see no benefit. Reminders and quotation templates save them time from the first day.', 'Managers keep asking for the old spreadsheet. The CRM report replaces it on an agreed date.'] },
+    ],
+    faqs: [
+      ['What is the difference between Poeage CRM and a custom CRM?', 'Poeage CRM is a ready product that we configure. A custom CRM is developed for your process. Most businesses should look at the ready product first, since it is quicker to put into use.'],
+      ['Can we import our existing customer data?', 'Yes. We import from Excel, CSV or another CRM after removing duplicates and correcting phone number formats.'],
+      ['Can the CRM connect to WhatsApp?', 'Yes, through the official WhatsApp Business Platform, so messages and templates are recorded against the customer.'],
+    ],
+    related: ['/enterprise-software/erp-development/', '/healthcare-technology/medical-crm/', '/products/crm-erp/'],
+  },
+  {
+    path: '/enterprise-software/erp-development/', service: 'ERP Software',
+    visual: { type: 'hub', label: 'Modules on one database', center: 'ERP', nodes: ['Purchase', 'Inventory', 'Production', 'Sales', 'Finance', 'Reports'] },
+    lead: 'ERP software that matches your workflow, from purchase to payment, with figures the owner can trust on any day of the month.',
+    answer: ['What does ERP software do?', 'ERP (enterprise resource planning) software connects purchase, stock, production, sales and finance in a single system. Each transaction is entered once and updates every related record. Managers can see stock, dues and margins without waiting for departments to compile reports.'],
+    blocks: [
+      { t: 'cards', h: 'Modules', items: [
+        ['Purchase', 'Requests, orders, receipts and supplier dues.'],
+        ['Inventory', 'Stock by location, batch and age, with reorder levels.'],
+        ['Production', 'Bills of material, job orders, consumption and wastage.'],
+        ['Sales', 'Orders, dispatch, invoices and receivables.'],
+        ['Finance', 'Ledgers, GST-ready records and cost tracking.'],
+        ['Administration', 'Users, approvals, branches and audit history.'],
+      ] },
+      { t: 'table', h: 'Fitted to the industries around us', intro: 'Erode and its neighbouring districts have their own ways of working. These are examples of what changes from one to another.', head: ['Industry', 'What the ERP must handle'], rows: [
+        ['Textiles and garments', 'Job work, lot and shade tracking, size and colour variants'],
+        ['Turmeric and agri trading', 'Grades, moisture, bag weights and commission'],
+        ['Oil and food processing', 'Batches, expiry dates, yield and by-products'],
+        ['Engineering units', 'Job cards, tooling and subcontracted operations'],
+        ['Distribution', 'Routes, schemes, returns and credit limits'],
+      ] },
+      { t: 'steps', h: 'Going live without stopping the business', items: [
+        ['Clean the masters', 'Items, suppliers and customers are corrected before import. It is dull work, and it decides the outcome.'],
+        ['Pilot one flow', 'One product line runs from purchase to invoice in the new system.'],
+        ['Run in parallel briefly', 'Old and new figures are compared for a short, fixed period.'],
+        ['Switch over', 'Opening balances are signed off and the old files become read-only.'],
+      ] },
+    ],
+    faqs: [
+      ['How long does ERP implementation take?', 'A focused first phase with purchase, stock and sales usually takes a few months. Production and finance depth add more. The quality of existing data affects the schedule more than the software does.'],
+      ['Can the ERP generate GST e-invoices?', 'E-invoicing can be integrated through a GST Suvidha Provider or the invoice registration portal’s API, for businesses above the notified turnover limit.'],
+      ['Can we start small?', 'Yes, and we recommend it. Start with the module that solves the biggest problem and add others once people are comfortable.'],
+    ],
+    related: ['/enterprise-software/crm-development/', '/products/billing-software/', '/robotics-automation/industrial-robotics/'],
+  },
+]
+
+const H = 'Healthcare Software'
+export const healthcarePages = [
+  {
+    path: '/healthcare-technology/', service: H,
+    visual: { type: 'hub', label: 'Every department, one record', center: 'Patient record', nodes: ['Appointments', 'Doctors', 'Laboratory', 'Pharmacy', 'Billing', 'Administration'] },
+    lead: 'Software for clinics and hospitals that follows the patient from first call to final bill, with each department working from the same record.',
+    answer: ['Where can I find medical ERP software in India?', 'Medical ERP software is offered by specialist healthcare software companies across India. Poeage Technology in Erode, Tamil Nadu, provides Poeage Medical ERP and Poeage Medical CRM. Ask any provider for a demonstration using your own departments, tariffs and reports before you decide.'],
+    blocks: [
+      { t: 'table', h: 'What each module covers', head: ['Module', 'What it does'], rows: [
+        ['Patient management', 'Registration, unique patient ID, visit history and documents'],
+        ['Appointment management', 'Doctor schedules, tokens, online booking and reminders'],
+        ['Doctor management', 'Consultation notes, prescriptions, availability and fee sharing'],
+        ['Billing and invoicing', 'Consultation, procedure, room and package charges'],
+        ['Laboratory management', 'Test orders, sample status, results and reports'],
+        ['Pharmacy operations', 'Prescriptions, batch and expiry tracking, returns'],
+        ['Medical inventory', 'Consumables and equipment by department'],
+        ['Staff management', 'Shifts, attendance and access by role'],
+        ['Reports and analytics', 'Collections, footfall, department performance and dues'],
+      ] },
+      { t: 'cards', h: 'Which system do you need?', items: [
+        ['Medical CRM', 'You want more enquiries to become appointments, and fewer missed follow-ups.', '/healthcare-technology/medical-crm/'],
+        ['Hospital management', 'You need registration, consultation and billing working smoothly every day.', '/healthcare-technology/hospital-management/'],
+        ['Medical ERP', 'You run several departments or branches and need stock, finance and staff included.', '/healthcare-technology/medical-erp/'],
+      ] },
+      { t: 'list', h: 'Handling patient data responsibly', items: ['Access depends on role. Reception does not see clinical notes, and pharmacy does not see unrelated history.', 'Views and edits of patient records are logged.', 'Data is encrypted in transit, and backups are tested by restoring them.', 'Consent and retention are designed with the Digital Personal Data Protection Act, 2023 in mind.', 'Integration with the Ayushman Bharat Digital Mission can be scoped for facilities that want to join it.'] },
+    ],
+    faqs: [
+      ['Is the software suitable for a single-doctor clinic?', 'Yes. A small clinic can start with appointments, prescriptions and billing, and leave the other modules switched off.'],
+      ['Can the system run if the internet goes down?', 'It can be installed on a local server inside the hospital so that daily work continues, with cloud backup when the connection returns.'],
+      ['Does the software give medical advice?', 'No. It records, organises and presents information. Clinical decisions remain with qualified professionals.'],
+    ],
+    related: ['/products/healthcare/', '/e-learning/medical-healthcare/', '/artificial-intelligence/business-automation/'],
+  },
+  {
+    path: '/healthcare-technology/medical-crm/', service: H,
+    visual: { type: 'flow', label: 'The relationship side of care', nodes: ['Patient enquires', 'Appointment booked', 'Reminder sent', 'Visit completed', 'Follow-up or recall'] },
+    lead: 'Keep track of every enquiry, appointment and follow-up, so patients are not lost between the first call and the next visit.',
+    answer: ['What is medical CRM software?', 'Medical CRM software manages a clinic’s or hospital’s communication with patients: enquiries, bookings, reminders, follow-ups and feedback. It differs from an electronic medical record, which stores clinical information. A CRM shows who contacted you, what they needed and whether they came back.'],
+    blocks: [
+      { t: 'cards', h: 'What Poeage Medical CRM covers', items: [
+        ['Enquiry tracking', 'Calls, website forms and WhatsApp messages recorded with their source and status.'],
+        ['Appointment coordination', 'Doctor calendars, rescheduling and waiting lists across branches.'],
+        ['Reminders', 'Messages before a visit reduce missed appointments and empty slots.'],
+        ['Follow-up and recall', 'Lists for review visits, vaccinations, dental recalls and annual check-ups.'],
+        ['Feedback', 'A short message after a visit, with complaints sent to a manager.'],
+        ['Reports', 'Where patients come from, how many book and how many return.'],
+      ] },
+      { t: 'table', h: 'How to choose a medical CRM', intro: 'Use these questions with any vendor, including us.', head: ['Ask', 'Why it matters'], rows: [
+        ['Can it send messages through an official WhatsApp or SMS service?', 'Unofficial tools can get your number blocked'],
+        ['Who can see patient phone numbers?', 'Staff changes should not become data leaks'],
+        ['Does it connect to our billing or hospital system?', 'Without this, reception types everything twice'],
+        ['Can we export our data at any time?', 'You should never be locked in'],
+        ['How does it handle consent and opt-out?', 'It is a legal duty and basic courtesy'],
+      ] },
+      { t: 'list', h: 'Who uses it', items: ['Multi-speciality and speciality clinics', 'Dental, eye, skin and fertility centres', 'Diagnostic centres and laboratories', 'Hospitals with an enquiry desk or call centre', 'Physiotherapy and wellness centres'] },
+    ],
+    faqs: [
+      ['Is a medical CRM different from a normal CRM?', 'Yes. It works with appointments, doctors, branches and recall dates in place of deals and sales stages, and it has stricter limits on who can see patient details.'],
+      ['Can it work with our existing hospital software?', 'Often, yes. If your current system has an API or allows scheduled exports, patient and appointment details can be shared.'],
+      ['Can we see it before deciding?', 'Yes. Request a demonstration and tell us your speciality and number of branches so we can show the relevant workflow.'],
+    ],
+    related: ['/healthcare-technology/medical-erp/', '/healthcare-technology/hospital-management/', '/enterprise-software/crm-development/'],
+  },
+  {
+    path: '/healthcare-technology/medical-erp/', service: H,
+    visual: { type: 'hub', label: 'Operations, connected', center: 'Medical ERP', nodes: ['Stores', 'Pharmacy', 'Laboratory', 'Finance', 'Staff', 'Departments'] },
+    lead: 'Bring departments, stock, staff and finance into the same system as patient care, and see the whole hospital on one dashboard.',
+    answer: ['What is the difference between medical ERP and hospital management software?', 'Hospital management software runs patient-facing work: registration, consultation, wards and billing. Medical ERP goes further into the business behind it, including purchase, stores, finance, payroll and multi-branch reporting. Smaller hospitals often begin with hospital management and add ERP functions as they grow.'],
+    blocks: [
+      { t: 'cards', h: 'What Poeage Medical ERP connects', items: [
+        ['Hospital administration', 'Departments, rooms, tariffs, approvals and documents.'],
+        ['Purchase and stores', 'Indents, supplier orders, receipts and department issues.'],
+        ['Pharmacy', 'Batch, expiry and stock value, linked to prescriptions.'],
+        ['Laboratory', 'Reagent use, test volume and turnaround time.'],
+        ['Finance', 'Collections, credit bills, expenses and doctor payouts.'],
+        ['Staff', 'Rosters, attendance and payroll inputs.'],
+      ] },
+      { t: 'list', h: 'Questions the dashboard should answer', intro: 'We design reports from the questions administrators ask every morning.', items: ['How much did we collect yesterday, by department and payment mode?', 'Which medicines expire in the next ninety days?', 'Which insurance or credit bills are overdue?', 'Where are patients waiting longest?', 'Which consumables are used faster than procedures explain?', 'How does each branch compare with last month?'] },
+      { t: 'steps', h: 'Implementation in a working hospital', intro: 'Care cannot pause for software, so we introduce it in stages.', items: [
+        ['Map departments and tariffs', 'Including the exceptions that only the billing counter knows.'],
+        ['Begin with registration and billing', 'Every other module depends on these.'],
+        ['Add pharmacy and laboratory', 'Opening stock is counted, not copied.'],
+        ['Add stores, finance and staff', 'With approvals and reports for management.'],
+        ['Review after the first month-end', 'We compare figures, fix gaps and plan the next improvements.'],
+      ] },
+    ],
+    faqs: [
+      ['Can one medical ERP serve several branches?', 'Yes. Each branch can keep its own stock, tariff and staff while management sees combined and separate reports.'],
+      ['Does it support insurance billing?', 'Credit and insurance bills, submission status and dues can be tracked. Direct electronic integration depends on the insurer or administrator and is scoped separately.'],
+      ['Can we migrate data from old software?', 'Patient masters, item lists and balances can normally be migrated. We review a sample export first and tell you what can be moved reliably.'],
+    ],
+    related: ['/healthcare-technology/hospital-management/', '/healthcare-technology/medical-crm/', '/products/healthcare/'],
+  },
+  {
+    path: '/healthcare-technology/hospital-management/', service: H,
+    visual: { type: 'flow', label: 'An outpatient visit', nodes: ['Registration and token', 'Consultation', 'Laboratory', 'Pharmacy', 'Bill and follow-up date'] },
+    lead: 'Smoother days at the front desk, in consulting rooms and at the billing counter, for clinics and hospitals of any size.',
+    answer: ['What are the benefits of hospital management software?', 'Hospital management software shortens registration, reduces missed charges, keeps patient history in one place and shows doctors and administrators what is happening now. The biggest gains usually come from removing repeated data entry between reception, laboratory, pharmacy and billing.'],
+    blocks: [
+      { t: 'table', h: 'Before and after', head: ['Daily task', 'On paper or separate tools', 'With one system'], rows: [
+        ['Finding a returning patient', 'Searching registers or old files', 'Search by phone number or ID'],
+        ['Sending a lab request', 'A slip carried by the patient', 'The order appears in the laboratory'],
+        ['Billing procedures', 'Added from memory', 'Added when the procedure is recorded'],
+        ['Knowing bed status', 'Calling each ward', 'A live board'],
+        ['Closing the day', 'Matching several cash books', 'One collection report by counter'],
+      ] },
+      { t: 'cards', h: 'Core functions', items: [
+        ['Front office', 'Registration, tokens, appointments and enquiries.'],
+        ['Outpatient', 'Vitals, notes, prescriptions and referrals.'],
+        ['Inpatient', 'Admission, bed allocation, daily charges and discharge summary.'],
+        ['Billing', 'Packages, advances, discounts with approval, and refunds.'],
+        ['Departments', 'Laboratory, radiology, pharmacy and theatre schedules.'],
+        ['Administration', 'Users, roles, tariffs and reports.'],
+      ] },
+      { t: 'list', h: 'What we need from you to begin', items: ['A list of departments and how patients move between them', 'Current tariff and package rates', 'Samples of your bill, prescription and discharge formats', 'The number of users, counters and branches', 'One person from your team who can make decisions'] },
+    ],
+    faqs: [
+      ['Can doctors use it on a tablet?', 'Yes. Consultation screens work in a browser on tablets and laptops. Common complaints, medicines and tests can be saved as templates to reduce typing.'],
+      ['Can patients receive reports on WhatsApp?', 'Reports can be shared through a secure link or an official WhatsApp Business account once the patient agrees.'],
+      ['Do you train hospital staff?', 'Yes. Training is given by role, in short sessions around shift timings, with support during the first weeks of use.'],
+    ],
+    related: ['/healthcare-technology/medical-erp/', '/healthcare-technology/medical-crm/', '/e-learning/medical-healthcare/'],
+  },
+]
+
+export const billingPage = {
+  path: '/products/billing-software/', service: 'Billing Software',
+  visual: { type: 'flow', label: 'What one bill updates', nodes: ['Item scanned or selected', 'Tax calculated', 'Stock reduced', 'Payment recorded', 'Daily report updated'] },
+  lead: 'Bill quickly at the counter, and have stock, dues and tax records updated by the same entry.',
+  answer: ['What should billing software for an Indian business include?', 'At minimum it should produce GST-compliant invoices, keep item and tax masters, record part payments and dues, update stock with each sale and give daily reports. Businesses above the notified turnover limit also need e-invoicing. Retail counters should check barcode and thermal printer support.'],
+  blocks: [
+    { t: 'cards', h: 'What it does', items: [
+      ['Invoices', 'GST and non-GST formats, quotations, credit notes and your own print layout.'],
+      ['Inventory', 'Stock reduces on sale and rises on purchase, with low-stock alerts.'],
+      ['Payments', 'Cash, UPI, card and credit, with customer-wise dues.'],
+      ['Reports', 'Daily sales, tax summary, item movement and outstanding payments.'],
+      ['Users and branches', 'Separate logins, limits on discounts and branch-wise figures.'],
+      ['Connections', 'Data can be passed to your CRM, ERP or accountant.'],
+    ] },
+    { t: 'table', h: 'Adapted by type of business', head: ['Business', 'What is different'], rows: [
+      ['Retail shops', 'Barcode billing, fast search and returns'],
+      ['Wholesale and distribution', 'Price lists, credit limits and bulk units'],
+      ['Restaurants', 'Tables, kitchen tickets and split bills'],
+      ['Pharmacies', 'Batch, expiry and prescription reference'],
+      ['Services', 'Recurring invoices, advances and time-based billing'],
+    ] },
+    { t: 'list', h: 'Moving from your current system', items: ['Send us your item and customer list in Excel.', 'We import it and set tax rates, units and opening stock.', 'Your staff practise on a test copy for a few days.', 'You start on an agreed date with opening dues entered.'] },
+  ],
+  faqs: [
+    ['Is it a desktop or online system?', 'The setup is agreed during the demonstration, based on the number of counters, your internet reliability and whether you need access from outside the shop.'],
+    ['Can we use our existing printer and barcode scanner?', 'Standard A4 and thermal printers and USB scanners normally work. Share the model numbers and we will confirm.'],
+    ['Can billing be extended to a full ERP later?', 'Yes. Item, customer and transaction records can be carried forward when you add purchase, production or finance modules.'],
+  ],
+  related: ['/enterprise-software/erp-development/', '/products/crm-erp/', '/saas-development/'],
+}
